@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  overflow: hidden;
+}
+
+input {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(254, 217, 37, 0.3);
+  color: #fed925;
+  font-family: monospace;
+}
+
+input:focus {
+  outline: none;
+  border-color: #fed925;
+}
+
+input::placeholder {
+  color: rgba(254, 217, 37, 0.4);
+}
